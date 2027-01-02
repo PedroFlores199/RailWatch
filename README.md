@@ -6,7 +6,7 @@
 
 ![Mapa y seguimiento de trenes](docs/demo.gif)
 
-| En 60 segundos | Qué puedes comprobar |
+| Función | Detalle |
 | --- | --- |
 | Seguir | Mapa de España, filtros de línea y trenes con colores según retraso. |
 | Consultar | Estaciones, próximas llegadas informadas e histórico por tren. |
@@ -87,7 +87,7 @@ GitHub Actions verifica Linux y Windows y construye las imágenes. El job de Win
 
 En 100.000 observaciones sintéticas, 30 repeticiones de la misma agregación dieron **15,58 ms de mediana en EF Core y 14,88 ms en Dapper**. Los resultados se compararon automáticamente; la diferencia es pequeña y no justifica atribuir toda la elección a velocidad. Dapper se usa aquí por el control sobre el SQL analítico. [Resultados y condiciones](docs/benchmark-results.json). Repetir: `BENCHMARK_POSTGRES` con base vacía y `dotnet run -c Release --project tools/RailWatch.Benchmarks`.
 
-[API en Swagger](http://localhost:5090/swagger) · Hub `/hubs/trains` · Salud `/health/live`, `/health/ready` · Métricas `/metrics` · [Decisiones](docs/architecture.md) · [Entrevista](docs/interview.md) · [Validación](docs/validation.md) · [Informe de puntualidad de la muestra](docs/punctuality-report.md).
+[API en Swagger](http://localhost:5090/swagger) · Hub `/hubs/trains` · Salud `/health/live`, `/health/ready` · Métricas `/metrics` · [Decisiones](docs/architecture.md) · [Validación](docs/validation.md) · [Informe de puntualidad de la muestra](docs/punctuality-report.md).
 
 ## Predicción y observabilidad
 
