@@ -6,7 +6,7 @@
 
 ![Mapa y seguimiento de trenes](docs/demo.gif)
 
-| En 60 segundos | Qué puedes comprobar |
+| Función | Detalle |
 | --- | --- |
 | Seguir | Mapa de España, filtros de línea y trenes con colores según retraso. |
 | Consultar | Estaciones, próximas llegadas informadas e histórico por tren. |
